@@ -280,7 +280,7 @@ It is **not intended for clinical diagnosis or real-world medical decision-makin
 
 # 👨‍💻 Author
 
-### Apurv Anand
+### Apurva Anand
 
 B.Tech Computer Science Engineering
 
