@@ -254,6 +254,8 @@ Open
 http://localhost:8501
 ```
 
+Smoke tests (`pytest`) are run from the `backend/` directory.
+
 ---
 
 # 🎯 Future Improvements
